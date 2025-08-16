@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "fix-deps": "node fix-dependencies.js"
   },
   "dependencies": {
     "react": "^18.3.1",
@@ -15,6 +16,7 @@
     "recharts": "^2.8.0",
     "axios": "^1.6.0",
     "react-datepicker": "^4.25.0",
+    "dayjs": "^1.11.10",
     "react-simple-maps": "^3.0.0",
     "d3-geo": "^3.1.0",
     "lucide-react": "^0.294.0"
